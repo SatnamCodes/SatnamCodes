@@ -32,7 +32,7 @@
 </details>
 
 <!-- totem -->
-<sub><b>Spinning true</b> · 9 contributions in the last 14 days · measured 2 Dec 2026</sub>
+<sub><b>Spinning true</b> · 16 contributions in the last 14 days · measured 3 Dec 2026</sub>
 <!-- /totem -->
 
 </div>
