@@ -1,11 +1,11 @@
 {
   "measurement": {
-    "measuredAt": "2026-12-23",
+    "measuredAt": "2026-12-24",
     "last14": 12,
     "active14": 6,
-    "usualFortnight": 10,
+    "usualFortnight": 9,
     "idleDays": 0,
-    "yearTotal": 302,
+    "yearTotal": 303,
     "steadiness": 0.943
   },
   "motion": {
