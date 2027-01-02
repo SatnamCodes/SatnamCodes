@@ -1,26 +1,26 @@
 {
   "measurement": {
-    "measuredAt": "2027-01-01",
+    "measuredAt": "2027-01-02",
     "last14": 12,
     "active14": 6,
-    "usualFortnight": 11,
-    "idleDays": 3,
-    "yearTotal": 295,
-    "steadiness": 0.888
+    "usualFortnight": 10.5,
+    "idleDays": 4,
+    "yearTotal": 294,
+    "steadiness": 0.914
   },
   "motion": {
     "state": "spinning true",
     "fallen": false,
-    "spinHz": 55.2,
-    "spinPeriod": 0.0181,
-    "leanDeg": 3.79,
-    "precessionPeriod": 0.513,
-    "nutationDeg": 0.15,
+    "spinHz": 55.7,
+    "spinPeriod": 0.018,
+    "leanDeg": 3.38,
+    "precessionPeriod": 0.522,
+    "nutationDeg": 0.13,
     "sleepHz": 47.8,
     "launch": {
-      "w": 346.81488026268744,
-      "theta": 0.06618288523562497,
-      "phid0": 11.765589079538186
+      "w": 349.9371748910911,
+      "theta": 0.05892231554732855,
+      "phid0": 11.562639424849353
     }
   }
 }
